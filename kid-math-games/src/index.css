@@ -1,0 +1,37 @@
+:root {
+  font-family: 'Segoe UI', 'Arial Rounded MT Bold', 'Nunito', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #1b2a4a;
+  background-color: #f3f6ff;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, #fef6d8, transparent 35%),
+    radial-gradient(circle at 80% 0%, #e3f2ff, transparent 30%),
+    #f3f6ff;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
